@@ -168,6 +168,13 @@
       "automerge" : false
     },
     {
+      "description": "Files a DDEV add-on generates (marked #ddev-generated) are overwritten by the next `ddev add-on get`, so their images are updated in the add-on's own repo and released from there, not edited in each project. Projects needing another image set the add-on's override variable in .ddev/.env instead.",
+      "matchFileNames": [
+        ".ddev/docker-compose.rustfs.yaml"
+      ],
+      "enabled": false
+    },
+    {
       "description": "Major and digest updates always need a human to review and merge; keep this rule last so it overrides any automerge enabled above.",
       "matchUpdateTypes": [
         "major",
